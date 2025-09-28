@@ -1,0 +1,32 @@
+@use '../helpers' as *;
+
+.agreement {
+    background-color: var(--color-light-caramel);
+    color: var(--color-b);
+    padding-block: rem(50);
+
+    h1 {
+        text-align: center;
+        @include fluid-text(32, 28);
+        margin-bottom: rem(30);
+        font-weight: 700;
+    }
+
+    h2 {
+        font-weight: 700;
+        @include fluid-text(24, 20);
+        margin-block: rem(30) rem(10);
+    }
+
+    p {
+        margin-bottom: rem(10);
+        line-height: 1.2;
+        @include fluid-text(18, 16);
+    }
+
+    a {
+        @include hover {
+            color: var(--color-white);
+        }
+    }
+}

@@ -1,0 +1,66 @@
+@use '../helpers' as *;
+
+.tariff-card {
+    display: flex;
+    flex-direction: column;
+    row-gap: rem(20);
+
+
+    &__header {
+        background-color: var(--color-brown);
+        color: var(--color-white);
+        border-radius: var(--border-radius);
+        padding: rem(25);
+        text-align: center;
+    }
+
+    &__header-title {}
+
+    &__body {
+        background-color: var(--color-caramel);
+        border-radius: var(--border-radius);
+        padding-inline: rem(25);
+        padding-block: var(--section-inner-padding);
+        @include flex-center();
+        flex-grow: 1;
+    }
+
+    &__list {
+        list-style-type: disc;
+        max-width: rem(460);
+    }
+
+    &__list-item {
+        line-height: 1.3;
+        font-weight: 700;
+        list-style-position: inside;
+    }
+
+    &__footer {
+        display: flex;
+        justify-content: center;
+    }
+
+    &__footer-price {
+        background-color: var(--color-brown);
+        color: var(--color-white);
+        font-weight: 700;
+        text-transform: uppercase;
+        border-radius: var(--border-radius);
+        padding: rem(18);
+        max-width: rem(220);
+        width: 100%;
+        text-align: center;
+
+
+        @include tablet {
+            max-width: 100%;
+        }
+
+        @include mobile {
+            @include flex-center;
+        }
+    }
+
+    &__footer-button {}
+}

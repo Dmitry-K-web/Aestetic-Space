@@ -1,0 +1,34 @@
+@use '../helpers' as *;
+
+.statistics {
+
+    &__inner {}
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: rem(20);
+
+        @include mobile {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+
+    &__item {
+        background-color: var(--color-light-caramel);
+        border-radius: var(--border-radius);
+        font-weight: 700;
+        padding: rem(15);
+        text-align: center;
+    }
+
+    &__item-digit {
+
+        @include fluid-text(96, 32);
+
+    }
+
+    &__item-text {
+        text-transform: uppercase;
+    }
+}

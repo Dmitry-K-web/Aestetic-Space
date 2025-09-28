@@ -1,0 +1,61 @@
+@use '../helpers' as *;
+
+.about {
+    --bottom-img: #{rem(75)};
+    padding-bottom: var(--bottom-img);
+
+    @include tablet {
+        --bottom-img: #{rem(60)};
+    }
+
+    @include mobile {
+        --bottom-img: #{rem(45)};
+    }
+
+    @include mobile-s {
+        --bottom-img: #{rem(30)};
+    }
+
+    &__wrapper {
+        background-color: var(--color-bege);
+        border-radius: var(--border-radius) var(--border-radius) 0 0;
+        position: relative;
+
+        &::after {
+            content: '';
+            background-image: url(/images/about-bottom.webp);
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: top;
+            top: 100%;
+            left: 0;
+            position: absolute;
+            width: 100%;
+            height: var(--bottom-img);
+        }
+    }
+
+    &__inner {
+        padding: var(--section-inner-padding);
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(30);
+        max-width: rem(950);
+
+        @include mobile {
+            row-gap: rem(20);
+        }
+    }
+
+    &__title {
+        font-weight: 700;
+    }
+
+    &__description {
+        text-wrap: balance;
+    }
+
+    &__text {
+        @include fluid-text(16, 14);
+    }
+}

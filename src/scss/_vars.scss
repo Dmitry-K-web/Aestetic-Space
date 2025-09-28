@@ -1,0 +1,30 @@
+@use 'helpers' as *;
+
+:root {
+    --color-black: #000000;
+    --color-white: #ffffff;
+    --color-brown: #3c342e;
+    --color-caramel: #8f7e70;
+    --color-light-caramel: #b5a395;
+    --color-bege: #ccc1b4;
+
+    --font-family: "Inter", sans-serif;
+
+    --border-radius: #{rem(30)};
+    --border-radius-2: #{rem(80)};
+    --section-padding: #{rem(50)};
+    --section-inner-padding: #{rem(50)};
+
+    --container-width: #{rem(1230)};
+    --container-padding-x: #{rem(15)};
+    --transition-duration: 0.4s;
+
+    @include mobile {
+        --section-padding: #{rem(35)};
+        --section-inner-padding: #{rem(30)};
+        --border-radius-2: #{rem(50)};
+    }
+    @include mobile-s{
+        --section-inner-padding: #{rem(25)};
+    }
+}

@@ -1,0 +1,28 @@
+@use '../helpers' as *;
+
+.header {
+    margin-block: rem(30);
+
+    &__inner {
+        display: flex;
+        justify-content: space-between;
+        gap: rem(25);
+
+        @include mobile {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+
+    &__logo {
+        @include hover {
+            opacity: .7;
+        }
+    }
+
+    &__logo-img {
+        border-radius: 0;
+    }
+
+    &__button {}
+}

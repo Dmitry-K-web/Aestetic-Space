@@ -1,0 +1,34 @@
+@use 'reset';
+@use 'fonts';
+@use 'vars';
+@use 'utils';
+@use 'global';
+
+@use 'blocks/overlay';
+@use 'blocks/toast';
+
+@use 'blocks/header';
+@use 'blocks/order-button';
+
+@use 'blocks/hero';
+@use 'blocks/card-promotion';
+
+@use 'blocks/statistics';
+
+@use 'blocks/about';
+
+@use 'blocks/projects';
+@use 'blocks/project-slider';
+
+@use 'blocks/tariffs';
+@use 'blocks/tariff-card';
+
+@use 'blocks/gallery';
+
+@use 'blocks/footer';
+@use 'blocks/agreement';
+
+@import '../../node_modules/aos/dist/aos.css';
+
+@import '../../node_modules/swiper/swiper.min.css';
+@import '../../node_modules/swiper/modules/navigation.min.css';

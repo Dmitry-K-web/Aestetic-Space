@@ -1,0 +1,52 @@
+@use '../helpers' as *;
+
+.card-promotion {
+    background-color: var(--color-brown);
+    padding-inline: rem(15);
+    padding-block: rem(30);
+    border-radius: var(--border-radius);
+    @include flex-center(false);
+    border-radius: 0 var(--border-radius-2);
+
+    @include mobile-s {
+        border-radius: var(--border-radius);
+    }
+
+    &__inner {
+        max-width: rem(300);
+        color: var(--color-white);
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(15);
+        justify-content: center;
+        text-align: center;
+    }
+
+    &__title {
+        text-transform: uppercase;
+    }
+
+    &__text {
+        text-wrap: balance;
+        @include fluid-text(16, 14);
+    }
+
+    &__img {
+        width: 100%;
+    }
+
+    &__link {
+        @include fluid-text(20, 18);
+        text-transform: uppercase;
+        width: 100%;
+        background-color: var(--color-black);
+        border-radius: var(--border-radius);
+        height: rem(50);
+        @include flex-center(true);
+
+        @include hover {
+            background-color: var(--color-light-caramel);
+            color: var(--color-black);
+        }
+    }
+}

@@ -1,0 +1,53 @@
+@use '../helpers' as *;
+
+.footer {
+    &__inner {
+        background-color: var(--color-caramel);
+        border-radius: var(--border-radius);
+        padding: var(--section-inner-padding);
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(35);
+    }
+
+    &__title {}
+
+    &__info,
+    &__bottom {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: rem(30);
+
+        @include mobile {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__info {}
+
+    &__info-item {
+        font-weight: 700;
+    }
+
+    &__info-title {}
+
+    &__info-text {
+        a {
+            @include hover {
+                color: var(--color-white);
+            }
+        }
+    }
+
+    &__bottom {}
+
+    &__logo {
+        @include hover {
+            opacity: .7;
+        }
+    }
+
+    &__logo-img {}
+
+    &__button {}
+}

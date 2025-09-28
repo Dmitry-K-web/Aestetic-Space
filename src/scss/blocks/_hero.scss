@@ -1,0 +1,104 @@
+@use '../helpers' as *;
+
+.hero {
+    --body-size: #{rem(650)};
+    --gap: #{rem(20)};
+    @include mobile {
+        --gap: #{rem(10)};
+    }
+
+    &__inner {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: var(--gap);
+
+        @include mobile {
+            grid-template-columns: 1fr;
+        }
+
+        @include mobile-s {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: var(--gap);
+
+        @include mobile {
+            flex-direction: row;
+        }
+
+        @include mobile-s {
+            flex-wrap: wrap;
+        }
+    }
+
+    &__header {
+        padding-inline: rem(15);
+        padding-block: rem(30);
+        background-color: var(--color-caramel);
+        border-radius: var(--border-radius-2) 0;
+        height: 100%;
+        @include flex-center(false);
+        flex-direction: column;
+        text-align: center;
+        row-gap: rem(10);
+
+        @include mobile {
+            width: 100%;
+        }
+
+        @include mobile-s {
+            border-radius: var(--border-radius);
+        }
+    }
+
+    &__header-title {
+        max-width: rem(250);
+        font-weight: 700;
+
+        text-transform: uppercase;
+    }
+
+    &__header-descr {
+        max-width: rem(250);
+        @include fluid-text(16, 14);
+    }
+
+    &__card {
+        @include mobile {
+            width: 100%;
+        }
+    }
+
+    &__body {
+        padding: var(--section-inner-padding) rem(15) rem(30);
+        background-color: var(--color-caramel);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: rem(15);
+        border-radius: 0 var(--border-radius) var(--border-radius) 0;
+
+        @include mobile {
+            border-radius: 0 0 var(--border-radius) var(--border-radius);
+        }
+
+        @include mobile-s {
+            border-radius: var(--border-radius);
+        }
+    }
+
+    &__body-title {
+        font-weight: 700;
+        @include fluid-text(54, 28);
+        text-align: center;
+        max-width: var(--body-size);
+    }
+
+    &__body-img {}
+}

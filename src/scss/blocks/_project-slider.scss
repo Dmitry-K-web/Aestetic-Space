@@ -1,0 +1,60 @@
+@use '../helpers' as *;
+
+
+.project-slider {
+    position: relative;
+    width: 100%;
+
+    &__wrapper {}
+
+    &__slide {
+
+
+        img {
+            width: 100%;
+            max-height: rem(600);
+            object-fit: cover;
+            height: 100%;
+        }
+    }
+
+    &__button-prev,
+    &__button-next {
+        background-color: var(--color-caramel);
+        border-radius: var(--border-radius);
+        padding: rem(8) rem(22);
+        @include flex-center(true);
+        margin: rem(10);
+        position: absolute;
+        bottom: 0;
+        z-index: 10;
+
+        @include hover {
+            background-color: var(--color-brown);
+
+            svg path {
+                fill: var(--color-white);
+            }
+        }
+
+    }
+
+    &__button-prev {
+        left: 0;
+    }
+
+    &__button-next {
+        right: 0;
+    }
+}
+
+.swiper {
+    &-wrapper {}
+
+    &-slide {}
+
+    &-button-disabled {
+        visibility: hidden;
+        opacity: 0;
+    }
+}

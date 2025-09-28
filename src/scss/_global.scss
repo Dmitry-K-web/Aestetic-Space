@@ -1,0 +1,36 @@
+@use 'helpers' as *;
+
+a,
+button,
+input,
+textarea,
+svg * {
+    transition-duration: var(--transition-duration);
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--font-family);
+    font-weight: 400;
+    background-color: var(--color-black);
+    color: var(--color-black);
+    @include fluid-text(20, 17);
+    line-height: 1.2;
+    overflow-x: hidden;
+}
+
+img {
+    border-radius: var(--border-radius);
+}
+
+.h2 {
+    font-weight: 700;
+    @include fluid-text(40, 26);
+}
+
+.page-section {
+    margin-bottom: var(--section-padding);
+}
